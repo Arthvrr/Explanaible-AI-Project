@@ -4,3 +4,5 @@ captum
 pandas
 matplotlib
 seaborn
+numpy
+jupyter

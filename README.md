@@ -1,6 +1,6 @@
 # XAI Project (2026/27) - P7: Attention and Input Attribution
 
-This repository contains the code, data, and deliverables for our Explainable AI (XAI) project, carried out as part of the University of Padua course.
+This repository contains the code, data, and deliverables for our Explanaible AI (XAI) project, carried out as part of the University of Padua course.
 
 ## 👥 Team
 
@@ -28,7 +28,7 @@ To ensure the reproducibility of our experiments, please follow these steps:
 1. **Clone the repository:**
 
    ```bash
-   git clone https://github.com/Arthvrr/Explainable-AI-Project.git
+   git clone https://github.com/Arthvrr/Explanaible-AI-Project.git
    cd repository-name
    ```
 
