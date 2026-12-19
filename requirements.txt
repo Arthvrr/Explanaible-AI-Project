@@ -6,3 +6,6 @@ matplotlib
 seaborn
 numpy
 jupyter
+datasets
+scipy
+ipykernel
