@@ -1,0 +1,36 @@
+{
+ "checkpoint": "textattack/roberta-base-SST-2",
+ "revision": "main",
+ "layers": 12,
+ "heads": 12,
+ "swapped_labels": false,
+ "attn_layer": 10,
+ "norm_layer": 10,
+ "selected_heads": [
+  [
+   9,
+   4
+  ],
+  [
+   10,
+   7
+  ],
+  [
+   10,
+   10
+  ],
+  [
+   10,
+   5
+  ],
+  [
+   10,
+   8
+  ],
+  [
+   10,
+   9
+  ]
+ ],
+ "seconds": 339
+}

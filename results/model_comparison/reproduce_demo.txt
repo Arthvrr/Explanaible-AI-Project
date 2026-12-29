@@ -1,0 +1,23 @@
+explained in 173 s
+accuracy                                   demo 0.912                  here 0.912
+hard: all / selection / evaluation         demo 79 / 21 / 58           here 79 / 21 / 58
+selected layers                            demo attn 4, norm 4         here {'attn': 4, 'norm': 4}
+selection part attn L4: ld_drop, Spearman |IG| demo 3.19, 0.33             here 3.19, 0.33
+selection part norm L4: ld_drop, Spearman |IG| demo 3.29, 0.32             here 3.29, 0.32
+selection part attn L5: ld_drop, Spearman |IG| demo 1.96, 0.25             here 1.96, 0.25
+Spearman attn L4 vs ig                     demo 0.26 [0.24, 0.28]      here 0.26 [0.24, 0.28]
+Spearman attn L4 vs |ig|                   demo 0.33 [0.30, 0.35]      here 0.33 [0.30, 0.35]
+Spearman norm L4 vs |ig|                   demo 0.32 [0.30, 0.35]      here 0.32 [0.30, 0.35]
+Spearman rollout vs |ig|                   demo 0.18 [0.16, 0.20]      here 0.18 [0.16, 0.20]
+Spearman ig_mask vs ig                     demo 0.65 [0.63, 0.66]      here 0.65 [0.63, 0.66]
+k=1 ld_drop attn L4: mask, delete          demo 2.77, 2.73             here 2.77, 2.73
+k=1 ld_drop norm L4: mask, delete          demo 3.15, 3.12             here 3.15, 3.12
+k=1 ld_drop rollout: mask, delete          demo 0.36, 0.14             here 0.36, 0.14
+k=1 ld_drop ig: mask, delete               demo 2.88, 2.70             here 2.88, 2.70
+k=1 ld_drop |ig|: mask, delete             demo 2.71, 2.56             here 2.71, 2.56
+k=1 ld_drop ig_mask: mask, delete          demo 3.57, 3.47             here 3.57, 3.47
+k=1 ld_drop random: mask, delete           demo 0.52, 0.41             here 0.52, 0.40
+top heads                                  demo 4,5 4,10 4,2 4,7 5,10 5,5 here 4,5 4,10 4,2 4,7 5,10 5,5
+ablate top 3 heads: ld_drop                demo 1.76 [1.68, 1.85]      here 1.76 [1.68, 1.85]
+ablate top 6 heads: ld_drop                demo 2.77 [2.68, 2.88]      here 2.77 [2.68, 2.88]
+ablating no heads changes nothing; total 227 s

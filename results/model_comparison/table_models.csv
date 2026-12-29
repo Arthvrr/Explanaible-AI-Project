@@ -1,0 +1,6 @@
+,layers x heads,labels swapped,accuracy,hard sentences,attention layer,norm layer,"IG error, median",IG error > 0.1,top word is first word,top word is punctuation
+Tiny BERT,2 x 2,False,0.857,91 of 559,0,0,0.000,0%,4%,1%
+DistilBERT,6 x 12,False,0.914,58 of 559,4,4,0.003,3%,6%,0%
+BERT,12 x 12,False,0.925,53 of 559,9,8,0.008,3%,11%,5%
+RoBERTa,12 x 12,False,0.946,43 of 559,10,10,0.000,1%,16%,1%
+GPT-2,12 x 12,False,0.919,52 of 559,8,8,0.002,8%,81%,9%

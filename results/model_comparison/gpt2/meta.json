@@ -1,0 +1,36 @@
+{
+ "checkpoint": "tanganke/gpt2_sst2",
+ "revision": "main",
+ "layers": 12,
+ "heads": 12,
+ "swapped_labels": false,
+ "attn_layer": 8,
+ "norm_layer": 8,
+ "selected_heads": [
+  [
+   7,
+   5
+  ],
+  [
+   6,
+   7
+  ],
+  [
+   8,
+   11
+  ],
+  [
+   9,
+   4
+  ],
+  [
+   3,
+   11
+  ],
+  [
+   6,
+   11
+  ]
+ ],
+ "seconds": 89
+}

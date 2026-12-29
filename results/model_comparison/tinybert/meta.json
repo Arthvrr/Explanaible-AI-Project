@@ -1,0 +1,28 @@
+{
+ "checkpoint": "philschmid/tiny-bert-sst2-distilled",
+ "revision": "main",
+ "layers": 2,
+ "heads": 2,
+ "swapped_labels": false,
+ "attn_layer": 0,
+ "norm_layer": 0,
+ "selected_heads": [
+  [
+   0,
+   1
+  ],
+  [
+   1,
+   0
+  ],
+  [
+   1,
+   1
+  ],
+  [
+   0,
+   0
+  ]
+ ],
+ "seconds": 40
+}

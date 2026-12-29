@@ -1,0 +1,36 @@
+{
+ "checkpoint": "textattack/bert-base-uncased-SST-2",
+ "revision": "refs/pr/2",
+ "layers": 12,
+ "heads": 12,
+ "swapped_labels": false,
+ "attn_layer": 9,
+ "norm_layer": 8,
+ "selected_heads": [
+  [
+   9,
+   7
+  ],
+  [
+   10,
+   10
+  ],
+  [
+   10,
+   11
+  ],
+  [
+   10,
+   4
+  ],
+  [
+   10,
+   1
+  ],
+  [
+   9,
+   0
+  ]
+ ],
+ "seconds": 1275
+}

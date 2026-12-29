@@ -15,11 +15,16 @@ We compare head-averaged attention, attention rollout, and Integrated Gradients.
 
 ## 📂 Repository Structure
 
-* `data/`: Contains the public dataset used for training and evaluation.
-* `notebooks/`: Contains the Jupyter Notebook files detailing our experiments and visualizations.
-* `report/`: Contains the LaTeX source code and PDF version of our final report (limited to 5 pages).
-* `presentation/`: Contains the slides for our 15–20-minute oral presentation.
-* `requirements.txt`: Lists the Python dependencies required to run the code.
+* `notebooks/`: Jupyter notebooks with our experiments and visualizations.
+  * `first_notebook.ipynb`: exploration of attention on single sentences.
+  * `demo_end_to_end.ipynb`: the whole analysis on DistilBERT.
+  * `model_comparison.ipynb`: the same question on five models. It only loads saved results.
+* `src/`: `p7.py` computes the results for the model comparison.
+* `results/`: figures and tables.
+* `report/`: LaTeX source of our final report (limited to 5 pages).
+* `requirements.txt`: Python dependencies.
+
+The SST-2 dataset is downloaded from Hugging Face by the code, so it is not stored here.
 
 ## 🚀 How to Reproduce the Experiments
 
@@ -29,7 +34,7 @@ To ensure the reproducibility of our experiments, please follow these steps:
 
    ```bash
    git clone https://github.com/Arthvrr/Explanaible-AI-Project.git
-   cd repository-name
+   cd Explanaible-AI-Project
    ```
 
 2. **Create and activate a virtual environment (optional but recommended):**
@@ -46,6 +51,12 @@ To ensure the reproducibility of our experiments, please follow these steps:
    ```
 
 4. **Run the Notebook:** Open the notebook files using Jupyter or VS Code and execute the cells sequentially. The pre-trained model will be automatically downloaded from Hugging Face during the first execution.
+
+5. **Recompute the model comparison** (optional, a GPU is recommended):
+
+   ```bash
+   python src/p7.py tinybert distilbert bert roberta gpt2
+   ```
 
 ## 🤖 Use of Artificial Intelligence Tools
 
