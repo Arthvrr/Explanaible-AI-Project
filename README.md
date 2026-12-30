@@ -16,7 +16,7 @@ We compare head-averaged attention, attention rollout, and Integrated Gradients.
 ## 📂 Repository Structure
 
 * `notebooks/`: Jupyter notebooks with our experiments and visualizations.
-  * `first_notebook.ipynb`: exploration of attention on single sentences.
+  * `case_study.ipynb`: case study of attention and attribution on a single example sentence.
   * `demo_end_to_end.ipynb`: the whole analysis on DistilBERT.
   * `model_comparison.ipynb`: the same question on five models. It only loads saved results.
 * `src/`: `p7.py` computes the results for the model comparison.
